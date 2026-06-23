@@ -39,23 +39,6 @@ I'm **Tyler**, a Computing Science graduate from the University of Alberta passi
 
 ---
 
-### [🧠 Algorithm Tutor](https://algorithm-tutor.vercel.app/)  
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white)
-
-**Description**: Visualizes sorting, searching, and array operations step-by-step, with interactive controls.  
-- Allows users to adjust speed, step forward/back, and work with varying array sizes.  
-
----
-
-### [🐸 Froggy Jumper](https://github.com/TylerBeach/Froggy-Jumper)  
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Pygame](https://img.shields.io/badge/Pygame-336633?logo=python&logoColor=white)  
-**Description**: Fast-paced 2D side-scroller where you jump over snakes and collect flies.  
-- Built with Python and Pygame.  
-- Difficulty increases as you survive longer.  
-- Why a frog? Because frogs are awesome! 🐸  
-
----
-
 ## 📫 Connect with Me
 
 - LinkedIn: [tylerbe](https://www.linkedin.com/in/tylerbe/)  
