@@ -3,11 +3,10 @@
 
 ## 🤸‍♂️ About Me
 
-I'm **Tyler**, a Computing Science graduate from the University of Alberta passionate about building things that matter.
+I'm **Tyler**, a Firmware Engineer @ Solidigm
 
-- Experienced in React, Next.js, JavaScript, Python, Java, C++, AWS, Firebase.  
-- Passionate about low-level programming, graphics, and full-stack development.
-- Always learning and pushing the boundaries of what's possible.
+- Experienced in Python, C++, React, Next,js and AWS.  
+- Passionate about systems programming, graphics, and full-stack development.
 
 ---
 
