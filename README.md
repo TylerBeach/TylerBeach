@@ -1,10 +1,10 @@
 # Tyler Beach
 
-
 ## 🤸‍♂️ About Me
 
-I'm **Tyler**, a Firmware Engineer @ Solidigm
+I'm **Tyler**, a Firmware Validation Engineer @ Solidigm
 
+- Currently building out a 6502 emulator and creating a game in 6502 assembly to run on it!
 - Experienced in Python, C++, React, Next,js and AWS.  
 - Passionate about systems programming, graphics, and full-stack development.
 
