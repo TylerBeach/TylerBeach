@@ -42,5 +42,5 @@ I'm **Tyler**, a Firmware Validation Engineer @ Solidigm
 
 - LinkedIn: [tylerbe](https://www.linkedin.com/in/tylerbe/)  
 - GitHub: [TylerBeach](https://github.com/TylerBeach)  
-- Email: tabeach@ualberta.ca  
+- Email: tylerallenbeach AT gmail DOT com
 - Resume: [Tyler Beach Resume](https://tylerbeach.site/resume)  
