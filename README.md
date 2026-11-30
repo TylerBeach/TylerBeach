@@ -2,7 +2,7 @@
 
 ## 🤸‍♂️ About Me
 
-I'm **Tyler**, a Firmware Validation Engineer @ Solidigm
+I'm **Tyler**, a Software Engineer @ Solidigm
 
 - Currently building out a 6502 emulator and creating a game in 6502 assembly to run on it!
 - Experienced in Python, C++, React, Next,js and AWS.  
